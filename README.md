@@ -80,6 +80,7 @@ ERROR release-noindex: /aeropress-basics would disappear from search: the new ve
 | Keep drafts private | [Drafts](docs/how-to/drafts.md) |
 | Improve articles and links | [Content and links](docs/how-to/content-and-links.md) |
 | Find broken addresses people visit | [404 log](docs/how-to/404-log.md) |
+| Fix a blank favicon in Nuxt | [Blank icon](docs/how-to/fix-a-blank-icon.md) |
 | Let an AI assistant read the checks | [AI assistants](docs/how-to/ai-assistants.md) |
 
 ## Does it replace Nuxt SEO?
