@@ -36,5 +36,3 @@ npx nuxt-ultimate-seo compare http://localhost:4802 http://localhost:4801
 ```
 
 This must fail: one article is gone without a redirect, and another turned `noindex`.
-
-Not installed? Use the [long command](../../README.md#try-it-in-one-minute) in place of `npx nuxt-ultimate-seo`.
