@@ -12,5 +12,5 @@ body:
     validations: { required: true }
   - type: input
     id: versions
-    attributes: { label: Versions, placeholder: 'nuxt-ultimate-seo 0.7.2, Nuxt 4.7.1, Node 24, Windows' }
+    attributes: { label: Versions, placeholder: 'nuxt-ultimate-seo 0.7.3, Nuxt 4.7.1, Node 24, Windows' }
     validations: { required: true }
