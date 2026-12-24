@@ -14,6 +14,7 @@
 - [Keep drafts private](how-to/drafts.md)
 - [Improve content and links](how-to/content-and-links.md)
 - [Read the 404 log](how-to/404-log.md)
+- [Fix a blank favicon in Nuxt](how-to/fix-a-blank-icon.md)
 - [Let an AI assistant read the checks](how-to/ai-assistants.md)
 
 **Look something up**
