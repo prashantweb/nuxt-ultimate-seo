@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.3 (2026-12-24)
+
+First release on npm. The guides use the short commands. Nothing else changed.
+
 ## 0.7.2 (2026-12-24)
 
 First public release.
