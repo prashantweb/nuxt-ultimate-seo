@@ -1,0 +1,95 @@
+{
+  "name": "nuxt-ultimate-seo",
+  "version": "0.7.2",
+  "description": "Test a Nuxt site against the written rules of Google and Pinterest, and stop releases that would hurt it. Works alongside @nuxtjs/seo.",
+  "license": "MIT",
+  "homepage": "https://github.com/prashantweb/nuxt-ultimate-seo#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prashantweb/nuxt-ultimate-seo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/prashantweb/nuxt-ultimate-seo/issues"
+  },
+  "keywords": [
+    "nuxt",
+    "nuxt-module",
+    "seo",
+    "seo-audit",
+    "technical-seo",
+    "pinterest",
+    "redirects",
+    "structured-data",
+    "google-discover",
+    "ci"
+  ],
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  },
+  "dependencies": {
+    "@nuxt/kit": "^4.7.1",
+    "citty": "^0.2.2",
+    "h3": "^1.15.11",
+    "htmlparser2": "^12.0.0",
+    "pathe": "^2.0.3",
+    "turndown": "^7.2.5"
+  },
+  "devDependencies": {
+    "@nuxt/content": "^3.17.1",
+    "@nuxt/eslint-config": "^1.17.0",
+    "@nuxt/module-builder": "^1.0.4",
+    "@nuxt/schema": "^4.7.1",
+    "@nuxt/test-utils": "^4.5.0",
+    "@nuxtjs/seo": "^6.2.1",
+    "@types/node": "^26.6.12",
+    "@types/turndown": "^5.0.6",
+    "eslint": "^10.17.0",
+    "jiti": "^2.6.1",
+    "nitropack": "^2.14.0",
+    "nuxt": "^4.7.1",
+    "typescript": "^5.9.3",
+    "unbuild": "^3.6.1",
+    "valibot": "^1.6.0",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6",
+    "vue-tsc": "^3.4.4",
+    "wrangler": "^4.177.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/types.d.mts",
+      "import": "./dist/module.mjs"
+    }
+  },
+  "main": "./dist/module.mjs",
+  "bin": {
+    "nuxt-ultimate-seo": "./bin/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "scripts": {
+    "build": "nuxt-module-build build",
+    "dev:prepare": "nuxt-module-build build --stub && nuxt-module-build prepare",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --project unit",
+    "test:e2e": "vitest run --project e2e",
+    "benchmark": "jiti test/benchmark/run.ts",
+    "verify": "npm run typecheck && npm run lint && npm run build && npm test && npm run test:e2e",
+    "docs": "jiti scripts/docs.ts",
+    "demo": "node examples/demo/server.mjs"
+  },
+  "peerDependencies": {
+    "nuxt": ">=4.6.1"
+  },
+  "peerDependenciesMeta": {
+    "nuxt": {
+      "optional": true
+    }
+  }
+}

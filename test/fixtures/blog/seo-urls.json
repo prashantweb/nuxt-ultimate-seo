@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "articles/articles/2.oud.md",
+      "path": "/articles/oud",
+      "title": "Oud"
+    },
+    {
+      "id": "art-1",
+      "path": "/articles/vanilla",
+      "title": "Vanilla",
+      "stable": true
+    }
+  ]
+}

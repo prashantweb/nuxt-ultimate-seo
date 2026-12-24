@@ -1,0 +1,18 @@
+name: False alarm
+description: It reported a problem that is not one. These come first.
+labels: [false alarm]
+body:
+  - type: input
+    id: code
+    attributes: { label: Finding, description: 'The code or the sentence, for example date-not-shown', placeholder: date-not-shown }
+    validations: { required: true }
+  - type: input
+    id: page
+    attributes: { label: Page, description: A public address, or the part of the HTML it is about }
+  - type: textarea
+    id: why
+    attributes: { label: Why is the page right? }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version, placeholder: 0.7.2 }

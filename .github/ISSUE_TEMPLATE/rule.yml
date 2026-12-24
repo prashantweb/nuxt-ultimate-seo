@@ -1,0 +1,11 @@
+name: Suggest a rule
+description: Google or Pinterest wrote it down, and we do not check it yet.
+labels: [new rule]
+body:
+  - type: input
+    id: source
+    attributes: { label: Where is it written? }
+    validations: { required: true }
+  - type: textarea
+    id: example
+    attributes: { label: A page that breaks it, and one that does not }
