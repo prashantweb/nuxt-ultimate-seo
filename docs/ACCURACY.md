@@ -1,6 +1,6 @@
 # Accuracy
 
-Version 0.7.2 finds 62 of 62 planted faults, with 0 false alarms on 29 clean pages.
+Version 0.7.3 finds 62 of 62 planted faults, with 0 false alarms on 29 clean pages.
 
 | Area | Found |
 |---|---|

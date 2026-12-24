@@ -3,10 +3,10 @@
 ## 1. Install
 
 ```bash
-npm install -D https://github.com/prashantweb/nuxt-ultimate-seo/releases/download/v0.7.2/nuxt-ultimate-seo-0.7.2.tgz
+npm install -D nuxt-ultimate-seo
 ```
 
-`pnpm add -D` and `yarn add -D` take the same address. You need Nuxt 4.6.1 or later and Node 22.22.3+, 24.15+ or 26+.
+`pnpm add -D` and `yarn add -D` work too. You need Nuxt 4.6.1 or later and Node 22.22.3+, 24.15+ or 26+.
 
 ## 2. Add the module
 

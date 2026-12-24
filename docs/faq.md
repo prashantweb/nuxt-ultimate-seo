@@ -8,10 +8,6 @@ Nobody can promise that. It finds known problems and says where the rule is writ
 
 The commands do: `report`, `probe`, `crawlers`, `compare`, `hydrated`, `links`, `content`. Redirects, Pins and the development panel need Nuxt.
 
-### Why is it not on npm?
-
-It will be. Until then, install the file from [the latest release](https://github.com/prashantweb/nuxt-ultimate-seo/releases/latest).
-
 ### Does it send my data anywhere?
 
 No. It has no account, no tracking and no server.
