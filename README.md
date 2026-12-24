@@ -4,18 +4,18 @@
 
 Tests a Nuxt site against 33 written rules, nearly all from Google and Pinterest, names the source of each one, and stops a release that would remove pages from search. Free and MIT.
 
-[![Tests](https://github.com/prashantweb/nuxt-ultimate-seo/actions/workflows/test.yml/badge.svg)](https://github.com/prashantweb/nuxt-ultimate-seo/actions/workflows/test.yml)
+[![npm](https://img.shields.io/npm/v/nuxt-ultimate-seo)](https://www.npmjs.com/package/nuxt-ultimate-seo) [![Tests](https://github.com/prashantweb/nuxt-ultimate-seo/actions/workflows/test.yml/badge.svg)](https://github.com/prashantweb/nuxt-ultimate-seo/actions/workflows/test.yml)
 
 [Try it](#try-it-in-one-minute) · [Guides](docs/README.md) · [How it works](docs/how-it-works.md) · [The 33 rules](docs/rules.md) · [Commands](docs/commands.md) · [Questions](docs/faq.md)
 
-![A report: each rule with pass or improve, what was found, and a link to the page where Google wrote the rule](docs/images/report.png)
+![A report: each rule with pass or improve, what was found, and a link to the page where Google wrote the rule](https://raw.githubusercontent.com/prashantweb/nuxt-ultimate-seo/main/docs/images/report.png)
 
 ## Try it in one minute
 
 You need [Node](https://nodejs.org) 22.22.3+, 24.15+ or 26+. Nothing is installed in your project, and the site can be built with anything:
 
 ```bash
-npx https://github.com/prashantweb/nuxt-ultimate-seo/releases/download/v0.7.2/nuxt-ultimate-seo-0.7.2.tgz report https://your-site.com
+npx nuxt-ultimate-seo report https://your-site.com
 ```
 
 It only reads pages, the way a browser would. Add `--html seo-report.html` for a page you can send to a client.
@@ -36,7 +36,7 @@ No site at hand? Clone this repository and run `node examples/demo/server.mjs`. 
 ## Install in a Nuxt project
 
 ```bash
-npm install -D https://github.com/prashantweb/nuxt-ultimate-seo/releases/download/v0.7.2/nuxt-ultimate-seo-0.7.2.tgz
+npm install -D nuxt-ultimate-seo
 ```
 
 ```ts
@@ -46,7 +46,7 @@ export default defineNuxtConfig({
 })
 ```
 
-Works with Nuxt 4.6.1 and later. From here, the short command works: `npx nuxt-ultimate-seo report https://your-site.com`. Next: [getting started](docs/getting-started.md).
+Works with Nuxt 4.6.1 and later. Next: [getting started](docs/getting-started.md).
 
 ## Three commands to know
 
@@ -80,6 +80,7 @@ ERROR release-noindex: /aeropress-basics would disappear from search: the new ve
 | Keep drafts private | [Drafts](docs/how-to/drafts.md) |
 | Improve articles and links | [Content and links](docs/how-to/content-and-links.md) |
 | Find broken addresses people visit | [404 log](docs/how-to/404-log.md) |
+| Fix a blank favicon in Nuxt | [Blank icon](docs/how-to/fix-a-blank-icon.md) |
 | Let an AI assistant read the checks | [AI assistants](docs/how-to/ai-assistants.md) |
 
 ## Does it replace Nuxt SEO?
@@ -98,7 +99,7 @@ No. [Nuxt SEO](https://nuxtseo.com) creates your sitemap, robots.txt, share imag
 
 Run `nuxt dev` and open `/__ultimate-seo`, or the SEO tab in Nuxt DevTools. It is never part of a build.
 
-![The panel on a phone: problems, one page as search engines read it, and Pins](docs/images/panel.png)
+![The panel on a phone: problems, one page as search engines read it, and Pins](https://raw.githubusercontent.com/prashantweb/nuxt-ultimate-seo/main/docs/images/panel.png)
 
 ## Contribute
 

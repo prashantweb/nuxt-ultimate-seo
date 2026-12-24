@@ -1,6 +1,6 @@
 {
   "name": "nuxt-ultimate-seo",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "description": "Test a Nuxt site against the written rules of Google and Pinterest, and stop releases that would hurt it. Works alongside @nuxtjs/seo.",
   "license": "MIT",
   "homepage": "https://github.com/prashantweb/nuxt-ultimate-seo#readme",
@@ -66,7 +66,7 @@
   },
   "main": "./dist/module.mjs",
   "bin": {
-    "nuxt-ultimate-seo": "./bin/cli.mjs"
+    "nuxt-ultimate-seo": "bin/cli.mjs"
   },
   "files": [
     "dist",

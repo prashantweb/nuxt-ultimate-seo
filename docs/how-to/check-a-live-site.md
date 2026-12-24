@@ -6,7 +6,7 @@ Works for any public site, also one that was not built with Nuxt.
 npx nuxt-ultimate-seo report https://your-site.com
 ```
 
-Not installed? Use the [long command](../../README.md#try-it-in-one-minute).
+You do not have to install it first.
 
 ## Useful choices
 
